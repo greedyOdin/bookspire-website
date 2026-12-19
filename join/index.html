@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Einladung in einen Buchclub – Bookspire</title>
+    <title>Einladung zum gemeinsamen Lesen – Bookspire</title>
     <meta name="robots" content="noindex" />
     <meta name="theme-color" content="#2f5d50" />
     <link rel="icon" type="image/png" href="/images/favicon.png" />
@@ -20,39 +20,94 @@
     </header>
 
     <main class="wrap narrow legal">
-      <h1>Du bist in einen Buchclub eingeladen.</h1>
-      <p>
-        Hast du Bookspire schon, öffnet dieser Link normalerweise direkt die App. Falls du stattdessen hier gelandet
-        bist, gib in der App unter Freund*innen → Buchclubs diesen Code ein:
-      </p>
-      <p><strong id="code" data-code></strong></p>
-      <p>Noch kein Bookspire? Es ist kostenlos für iPhone und Android:</p>
-      <div class="store-badges">
-        <a class="badge-apple" href="https://apps.apple.com/app/id6825961262"><img src="/images/badges/appstore-de.svg" width="144" height="48" alt="Laden im App Store" /></a>
-        <a class="badge-google" href="https://play.google.com/store/apps/details?id=com.greedyodin.bookspire&amp;hl=de"><img src="/images/badges/play-de.png" width="160" height="62" alt="Jetzt bei Google Play" /></a>
-      </div>
-      <p><a href="/">Mehr über Bookspire</a></p>
-
-      <div lang="en">
-        <h2>You are invited to a book club.</h2>
+      <div id="club">
+        <h1>Du bist in einen Buchclub eingeladen.</h1>
         <p>
-          If you already have Bookspire, this link usually opens the app. If you ended up here instead, enter this
-          code in the app under Friends → Book clubs:
+          Hast du Bookspire schon, öffnet dieser Link normalerweise direkt die App. Falls du stattdessen hier gelandet
+          bist, gib in der App unter Taverne → Buchclubs diesen Code ein:
         </p>
-        <p><strong data-code></strong></p>
-        <p>No Bookspire yet? It is free for iPhone and Android:</p>
+        <p><strong id="code" data-code></strong></p>
+        <p>Noch kein Bookspire? Es ist kostenlos für iPhone und Android:</p>
         <div class="store-badges">
-          <a class="badge-apple" href="https://apps.apple.com/app/id6825961262"><img src="/images/badges/appstore-en.svg" width="144" height="48" alt="Download on the App Store" /></a>
-          <a class="badge-google" href="https://play.google.com/store/apps/details?id=com.greedyodin.bookspire&amp;hl=en"><img src="/images/badges/play-en.png" width="160" height="62" alt="Get it on Google Play" /></a>
+          <a class="badge-apple" href="https://apps.apple.com/app/id6825961262"><img src="/images/badges/appstore-de.svg" width="144" height="48" alt="Laden im App Store" /></a>
+          <a class="badge-google" href="https://play.google.com/store/apps/details?id=com.greedyodin.bookspire&amp;hl=de"><img src="/images/badges/play-de.png" width="160" height="62" alt="Jetzt bei Google Play" /></a>
+        </div>
+        <p><a href="/">Mehr über Bookspire</a></p>
+
+        <div lang="en">
+          <h2>You are invited to a book club.</h2>
+          <p>
+            If you already have Bookspire, this link usually opens the app. If you ended up here instead, enter this
+            code in the app under Tavern → Book clubs:
+          </p>
+          <p><strong data-code></strong></p>
+          <p>No Bookspire yet? It is free for iPhone and Android:</p>
+          <div class="store-badges">
+            <a class="badge-apple" href="https://apps.apple.com/app/id6825961262"><img src="/images/badges/appstore-en.svg" width="144" height="48" alt="Download on the App Store" /></a>
+            <a class="badge-google" href="https://play.google.com/store/apps/details?id=com.greedyodin.bookspire&amp;hl=en"><img src="/images/badges/play-en.png" width="160" height="62" alt="Get it on Google Play" /></a>
+          </div>
+        </div>
+      </div>
+
+      <div id="buddy" hidden>
+        <h1>Lies ein Buch gemeinsam mit anderen.</h1>
+        <p>
+          Du bist zu einem Buddy Read eingeladen: Ihr lest dasselbe Buch zur selben Zeit, seht, wie weit alle sind,
+          und sprecht darüber, ohne euch etwas zu verraten.
+        </p>
+        <p>Hast du Bookspire schon, öffne die Einladung in der App:</p>
+        <p><a class="button" data-open>In Bookspire öffnen</a></p>
+        <p>
+          Noch kein Bookspire? Es ist kostenlos für iPhone und Android. Leg nach dem Installieren ein Konto an und
+          tippe dann noch einmal auf den Link, den du bekommen hast.
+        </p>
+        <div class="store-badges">
+          <a class="badge-apple" href="https://apps.apple.com/app/id6825961262"><img src="/images/badges/appstore-de.svg" width="144" height="48" alt="Laden im App Store" /></a>
+          <a class="badge-google" href="https://play.google.com/store/apps/details?id=com.greedyodin.bookspire&amp;hl=de"><img src="/images/badges/play-de.png" width="160" height="62" alt="Jetzt bei Google Play" /></a>
+        </div>
+        <p>
+          Kennt deine App die Einladung nicht, schließ Bookspire einmal ganz und öffne es neu, damit es sich
+          aktualisiert. Tippe danach noch einmal auf den Link.
+        </p>
+        <p><a href="/">Mehr über Bookspire</a></p>
+
+        <div lang="en">
+          <h2>Read a book together with others.</h2>
+          <p>
+            You are invited to a buddy read: you read the same book at the same time, see how far everyone is and talk
+            about it without giving anything away.
+          </p>
+          <p>If you already have Bookspire, open the invitation in the app:</p>
+          <p><a class="button" data-open>Open in Bookspire</a></p>
+          <p>
+            No Bookspire yet? It is free for iPhone and Android. After installing it, create an account and then tap
+            the link you were sent once more.
+          </p>
+          <div class="store-badges">
+            <a class="badge-apple" href="https://apps.apple.com/app/id6825961262"><img src="/images/badges/appstore-en.svg" width="144" height="48" alt="Download on the App Store" /></a>
+            <a class="badge-google" href="https://play.google.com/store/apps/details?id=com.greedyodin.bookspire&amp;hl=en"><img src="/images/badges/play-en.png" width="160" height="62" alt="Get it on Google Play" /></a>
+          </div>
+          <p>
+            If your app does not know the invitation, close Bookspire completely and open it again so that it can
+            update. Then tap the link once more.
+          </p>
         </div>
       </div>
     </main>
 
     <script>
-      const code = new URLSearchParams(location.search).get('code') || '–';
+      const params = new URLSearchParams(location.search);
+      const code = params.get('code') || '–';
       document.querySelectorAll('[data-code]').forEach((element) => {
         element.textContent = code;
       });
+      if (params.get('kind') === 'buddy') {
+        document.getElementById('club').hidden = true;
+        document.getElementById('buddy').hidden = false;
+        document.querySelectorAll('[data-open]').forEach((link) => {
+          link.href = `bookspire://join?code=${encodeURIComponent(code)}&kind=buddy`;
+        });
+      }
     </script>
   </body>
 </html>
