@@ -804,6 +804,113 @@ figure {
   color: var(--text-secondary);
 }
 
+/* Voices */
+
+/* Reviews from the stores: a row to swipe on a phone, all at once where there is room. */
+.voices {
+  margin-top: clamp(3rem, 9vw, 5.5rem);
+  text-align: center;
+}
+
+.voices-sprite {
+  position: absolute;
+}
+
+.voices-ratings,
+.voices-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.voices-ratings {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 2.5rem;
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.voices-ratings strong {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: var(--heading);
+}
+
+.voices-list {
+  display: flex;
+  gap: 1rem;
+  /* To the screen's edges, so the next card peeks in; room below for the cards' shadow. */
+  margin: 1.25rem -1rem 0;
+  padding: 0 1rem 0.5rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: 1rem;
+  text-align: left;
+}
+
+.voices-list > li {
+  flex: 0 0 min(19rem, 82%);
+  display: flex;
+  scroll-snap-align: start;
+}
+
+.voice {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  background: var(--card);
+  border-radius: 1.25rem;
+  padding: 1.25rem;
+  box-shadow: 0 4px 0 var(--shadow);
+}
+
+.voice-stars {
+  display: flex;
+  gap: 0.2rem;
+  fill: var(--brass);
+}
+
+.voice blockquote {
+  flex: 1;
+  margin: 0.6rem 0 0.75rem;
+}
+
+.voice blockquote p {
+  margin: 0;
+}
+
+.voice figcaption,
+.voices-note {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.voices-note {
+  max-width: 44rem;
+  margin: 1rem auto 0;
+}
+
+@media (min-width: 46rem) {
+  .voices-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-inline: 0;
+    padding-inline: 0;
+    overflow: visible;
+  }
+}
+
+@media (min-width: 60rem) {
+  .voices-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
 /* FAQ */
 
 .faq details {
